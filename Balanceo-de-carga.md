@@ -77,7 +77,8 @@ Mientras el hostname cambia, el contador sigue subiendo (7, 8, 9), porque las tr
 
 ### Comparación con `docker ps`
 
-![docker ps con los CONTAINER ID de las réplicas](pegar-captura-5-aqui)
+<img width="1891" height="390" alt="Soft7" src="https://github.com/user-attachments/assets/e149d724-e69d-4819-93fe-ea31deb081fb" />
+
 
 | Hostname observado | CONTAINER ID | Contenedor |
 |---|---|---|
@@ -91,11 +92,12 @@ Los tres hostnames coinciden con identificadores de contenedores distintos, lo q
 
 El dashboard está en `http://localhost:8080`. En **HTTP → Services**, el servicio `web@docker` muestra los **5 servidores** que Traefik descubrió automáticamente, todos en estado `UP` (direcciones `172.18.0.4` a `172.18.0.8`, puerto 8000, peso 1):
 
-![Dashboard: servicio web@docker con 5 servidores UP](pegar-captura-6-aqui)
+<img width="945" height="476" alt="Soft11" src="https://github.com/user-attachments/assets/84a48adc-8690-4be6-8493-438aa7a443ec" />
 
 En **HTTP → Routers**, el router `web@docker` muestra el camino completo de una petición: entra por el *entrypoint* `web` (`:4000`), el router aplica la regla ``Host(`localhost`)`` y la envía al servicio `web`:
 
-![Dashboard: router web@docker](pegar-captura-7-aqui)
+<img width="947" height="322" alt="Soft12" src="https://github.com/user-attachments/assets/e0627295-0380-4831-8ef0-70e9e9c93ede" />
+
 
 ## Notas importantes
 
